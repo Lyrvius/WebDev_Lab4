@@ -17,13 +17,6 @@ body{
     overflow: hidden;
 }
 
-.container {
-    position: relative;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
 #earth{
     width: var(--earth-width);
     z-index: 0;
